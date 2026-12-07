@@ -101,20 +101,11 @@ My solutions to the LeetCode SQL 50 Study Plan.
 
 ---
 
-## 2. Database Questions
-
-### Day-1
+## 2. Extra Questions' Solutions
 
 | #    | Problem                         | Difficulty | Solution |
 | ---- | ------------------------------- | ---------- | -------- |
 | 176 | Second Highest Salary | Medium | [Solution](Database%Questions/SecondHighestSalary.sql) |
-
-
-
-### Total Questions
-
-| # | Problem | Difficulty | Solution |
-|---|---------|------------|----------|
 | 175 | Combine Two Tables | Easy | |
 | 177 | Nth Highest Salary | Medium | |
 | 178 | Rank Scores | Medium | |
